@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/utilities-strings-banner-dark.png">
+  <img alt="utilities-strings" src="art/utilities-strings-banner-light.png">
+</picture>
+
 # Strings Utilities
 > A PHP utility class that creates a fluent interface for interacting with strings
 
