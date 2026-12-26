@@ -265,7 +265,7 @@ class Utility implements Stringable
 
         $haystack = $this->haystack($offset);
 
-        return array_all($parameters, fn ($needle): bool => str_contains($haystack, (string) $needle->value()));
+        return array_all($parameters, fn (\Myerscode\Utilities\Strings\Utility $needle): bool => str_contains($haystack, (string) $needle->value()));
     }
 
     /**
@@ -287,7 +287,7 @@ class Utility implements Stringable
 
         $haystack = $this->haystack($offset);
 
-        return array_any($parameters, fn ($needle): bool => str_contains($haystack, (string) $needle->value()));
+        return array_any($parameters, fn (\Myerscode\Utilities\Strings\Utility $needle): bool => str_contains($haystack, (string) $needle->value()));
     }
 
     /**

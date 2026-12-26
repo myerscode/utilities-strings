@@ -20,7 +20,7 @@ final class ApplyPaddingTest extends BaseStringSuite
     }
 
     #[DataProvider('__validData')]
-    public function testStringIsPaddedOnBothSides(string $expected, string $string, int $left = 0, int $right = 0, $padding = ' '): void
+    public function testStringIsPaddedOnBothSides(string $expected, string $string, int $left = 0, int $right = 0, string $padding = ' '): void
     {
         $utility = $this->utility($string);
         $reflectionClass = new ReflectionClass($utility::class);
